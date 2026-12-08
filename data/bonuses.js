@@ -33,6 +33,19 @@ window.civBonuses = {
         ],
         civic: "Birtūtu, Tupšarrūtu, Kibrāt Arba'i"
     },
+    "Babylon": {
+        ability_name: "City at the Center of the World",
+        ability: "Every time you build a [food] Food Building, [culture] Culture Building, or Wonder in a City, gain an additional growth event in that City. -2 Settlement Limit. +30% [production] Production towards constructing the Hanging Gardens.",
+        attributes: "Cultural, Expansionist",
+        units: [
+            "Qašti — ranged unit; +1 Combat Strength to adjacent Districts and Wonders",
+            "Tamkāru — merchant; [culture] Culture per tile from the Capital when creating a Trade Route"
+        ],
+        infrastructure: [
+            "Kirimāḫu — river improvement; [food] Food, plus [food] Food for adjacent Districts"
+        ],
+        civic: "Purratu, Akitu, Enuma Elish, Golden Interval"
+    },
     "Egypt": {
         ability_name: "Gifts of Osiris",
         ability: "+2 [production] Production on Improvements and Districts on Navigable Rivers. Minor rivers do not end unit Movement. +30% [production] Production towards constructing the Pyramids.",
@@ -47,6 +60,21 @@ window.civBonuses = {
             "Mortuary Temple — [gold] Gold building; [happiness] Happiness near rivers"
         ],
         civic: "Arrival of Hapi, Scales of Anubis, Light of Amun-Ra"
+    },
+    "Gaul": {
+        ability_name: "Favor of Cernunnos",
+        ability: "+2 [production] Production in Settlements if there is not another one of your City Centers within 6 tiles. +2 [gold] Gold in Settlements within 6 tiles of another Civilization's border. Towns with any focus can purchase Fortification Buildings. +30% [production] Production towards constructing Vix.",
+        attributes: "Economic, Expansionist",
+        units: [
+            "Gaisatai — infantry; +1 Combat Strength from adjacent Military Units",
+            "Druid — fast civilian; free Nemeton when founding a Town on a Breathtaking tile"
+        ],
+        infrastructure: [
+            "Dūnon — quarter; +25 HP on Fortified Districts in this Settlement",
+            "Nemeton — [happiness] Happiness building, [culture] Culture near Breathtaking tiles and Wonders",
+            "Goben — [happiness] Happiness building, [production] Production near foreign tiles"
+        ],
+        civic: "Coligny Quinquennium, Dobnoredus Gobannus, Vae Victis"
     },
     "Greece": {
         ability_name: "Demokratia",
@@ -274,6 +302,21 @@ window.civBonuses = {
             "Water Puppet Theater — [food] Food and [happiness] Happiness on Floodplains; flood-proof settlement"
         ],
         civic: "Cấm Quân, Chữ Nôm, Thành Hoàng, Tứ Dân"
+    },
+    "England": {
+        ability_name: "Magna Carta",
+        ability: "+4 [culture] Culture on [gold] Gold Buildings and +4 [gold] Gold on [culture] Culture Buildings, doubled for Settlements on Islands and in Distant Lands. Towns on Islands may purchase [gold] Gold Buildings regardless of focus. +30% [production] Production towards constructing the Globe Theatre.",
+        attributes: "Cultural, Economic",
+        units: [
+            "Longbow — ranged unit with increased Range and cost",
+            "Merchant Adventurer — merchant; [influence] Influence or [gold] Gold when creating Trade Routes"
+        ],
+        infrastructure: [
+            "Abbey — quarter; [culture] Culture per Town following your Religion",
+            "Chapter House — [culture] Culture building, more near Happiness Buildings and Wonders",
+            "Chapel — [gold] Gold building with 2 Great Work slots and no maintenance"
+        ],
+        civic: "Angevin Empire, English Reformation, Board of Trade"
     },
     "Goryeo": {
         ability_name: "Byeongjo",
@@ -732,7 +775,7 @@ window.leaderBonuses = {
     "Elizabeth": {
         ability_name: "Royal Monopoly",
         ability: "Unlimited Trade Route Range. When you found a Settlement on a different Continent than your Capital, receive a Great Work. Naval Units, Embarked Settlers, and Embarked Merchants gain increased Movement. Merchants and Settlers have reduced training costs. Land Combat Units take reduced Combat Strength per Age.",
-        attributes: "Economic, Diplomatic",
+        attributes: "Cultural, Economic",
         agenda: "Trade Agreement"
     },
     "Friedrich (Oblique)": {
@@ -752,6 +795,12 @@ window.leaderBonuses = {
         ability: "+3 Combat Strength for Cavalry Units, or +5 when in a Command Radius. Army Commanders have +1 Movement even when no Units are packed into them. Once per Age, Army Commanders can use the Convert Independents action to convert adjacent Independent Military Units to your control.",
         attributes: "Militaristic, Expansionist",
         agenda: "Tümen"
+    },
+    "George Washington": {
+        ability_name: "Constitutional Convention",
+        ability: "Gain a Migrant in your Capital when entering a Celebration. Start with two additional Social Policies and an additional Social Policy slot. For each Social Policy (not Tradition) slotted into your Government, +1 [food] Food per Age in Towns and +2 [happiness] Happiness per Age in Cities.",
+        attributes: "Diplomatic, Expansionist",
+        agenda: "Heart of His Countrymen"
     },
     "Gilgamesh": {
         ability_name: "Once Mortal, Twice Divine",

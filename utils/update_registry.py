@@ -62,6 +62,9 @@ ALIASES = {
     "sengoku": "sengoku japan",
     "mongolian": "mongolia",
     "norman": "normans",
+    "babylonian": "babylon",
+    "gallic": "gaul",
+    "english": "england",
     "catherine the great": "catherine",
     "edward teach": "blackbeard",
 }
