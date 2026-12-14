@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-09-21T11:31:14+00:00",
-  "source": "https://civilization.2k.com/civ-vii (rosters via https://civilization.fandom.com/api.php fallback)",
+  "generatedAt": "2026-12-14T23:57:54+00:00",
+  "source": "https://civilization.2k.com/civ-vii",
   "civs": [
     {
       "name": "Aksum",
@@ -13,9 +13,9 @@
       "dlc": "Right to Rule Collection"
     },
     {
-      "name": "Babylonian",
+      "name": "Babylon",
       "age": "Antiquity",
-      "dlc": null
+      "dlc": "Hall of History Collection"
     },
     {
       "name": "Carthage",
@@ -28,9 +28,9 @@
       "dlc": null
     },
     {
-      "name": "Gallic",
+      "name": "Gauls",
       "age": "Antiquity",
-      "dlc": null
+      "dlc": "Hall of History Collection"
     },
     {
       "name": "Greece",
@@ -108,9 +108,9 @@
       "dlc": "Right to Rule Collection"
     },
     {
-      "name": "English",
+      "name": "England",
       "age": "Exploration",
-      "dlc": null
+      "dlc": "Hall of History Collection"
     },
     {
       "name": "Goryeo",
@@ -139,11 +139,6 @@
     },
     {
       "name": "Ming China",
-      "age": "Exploration",
-      "dlc": null
-    },
-    {
-      "name": "Mongolian",
       "age": "Exploration",
       "dlc": null
     },
@@ -295,8 +290,8 @@
       "dlc": "Tides of Power Collection"
     },
     {
-      "name": "Elizabeth",
-      "dlc": null
+      "name": "Elizabeth I",
+      "dlc": "Hall of History Collection"
     },
     {
       "name": "Friedrich",
@@ -308,7 +303,7 @@
     },
     {
       "name": "George Washington",
-      "dlc": null
+      "dlc": "Hall of History Collection"
     },
     {
       "name": "Gilgamesh",
@@ -388,6 +383,18 @@
     }
   ],
   "collections": [
+    {
+      "name": "Hall of History Collection",
+      "leaders": [
+        "Elizabeth I",
+        "George Washington"
+      ],
+      "civs": [
+        "Babylon",
+        "Gauls",
+        "England \"]"
+      ]
+    },
     {
       "name": "Brush and Blade Collection",
       "leaders": [
